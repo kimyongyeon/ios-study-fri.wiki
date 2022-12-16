@@ -1,1 +1,5 @@
-Welcome to the ios-study-fri wiki!
+환영 합니다. 
+ios 개발공부 모임 위키 입니다.
+앞으로 조금씩 정리 하겠습니다.
+
+감사합니다.
